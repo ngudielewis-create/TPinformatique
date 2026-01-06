@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhoneStore - Vente de Téléphones</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>📱 PhoneStore</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#produits">Produits</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon">
+                <span id="cart-count">0</span>
+                🛒
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil" class="hero">
+            <h2>Découvrez notre collection de téléphones</h2>
+            <p>Les meilleurs smartphones aux meilleurs prix</p>
+        </section>
+
+        <section id="produits" class="products-section">
+            <h2 class="section-title">Nos Téléphones</h2>
+            <div class="products-grid" id="products-container">
+                <!-- Les produits seront ajoutés dynamiquement -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal pour afficher les détails du produit -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modal-body">
+                <!-- Contenu du modal -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal pour ajouter des photos -->
+    <div id="add-photo-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Ajouter des photos au produit</h2>
+            <div class="photo-upload">
+                <input type="file" id="photo-input" multiple accept="image/*">
+                <button id="upload-photos-btn">Télécharger les photos</button>
+                <div id="preview-container" class="preview-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 PhoneStore. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
